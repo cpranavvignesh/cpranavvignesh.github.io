@@ -1,0 +1,15 @@
+---
+title: "Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement"
+collection: "publications"
+date: 2027-04-01
+authors: "Michal Korniak*, Marco Bagatella*, Ralf Römer*, Michal Nauman, Yarden As, <strong>Pranav Vignesh</strong>, et al."
+venue: "International Conference on Learning Representations (ICLR), 2027"
+venue_short: "ICLR 2027"
+domain: "robot learning"
+excerpt: "The introduction of generalist robot policies has enabled a single, large model to learn to perform a variety of tasks from a vast pre-training corpus. While these models often exhibit powerful zero-shot generalization capabilities, they typically require an adaptation phase to achieve sufficient performance in deployment. Iterated self-improvement via reinforcement learning (RL) has demonstrated promise in enabling this adaptation, yet such approaches have been largely explored in single-task settings - where the goal is to simply improve on a narrow deployment task - which lies in stark contrast to the multi-task capabilities of the base policy. In this work we ask whether generalist robot policies are capable of multi-task, generalist improvement in deployment - targeting many diverse tasks simultaneously - and what algorithmic recipe enables this. To answer this question, we first develop a set of structured evaluations to test generalist improvement capabilities, and systematically evaluate algorithmic and practical design choices regarding value estimation, policy extraction and resource allocation. We show that not only can generalist policies be improved online across diverse tasks, but that the right recipe can enable generalization and increase performance on tasks not considered during online training. We characterize when this generalization occurs and show that both the training task distribution and the use of value-based RL are critical. To the best of our knowledge, this is among the first evidence for online generalist improvement for robot foundation models."
+header:
+  teaser: "publications/generalist-improvement.svg"
+paperurl: "https://arxiv.org/abs/2611.06905"
+projecturl: "https://lasgroup.github.io/generalist-improvement/"
+codeurl: "https://github.com/lasgroup/generalist-improvement"
+---
