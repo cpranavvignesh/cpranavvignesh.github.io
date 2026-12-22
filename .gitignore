@@ -13,7 +13,7 @@ node_modules
 package-lock.json
 
 # Ignore local bundler env (the isolated gem install)
-vendor/
+/vendor/
 .bundle/
 
 # Ignore local Claude Code tooling (launch config, etc.)
