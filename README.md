@@ -7,6 +7,7 @@ Personal website, built with Jekyll on GitHub Pages. The theme is a restyled
 
 - `_config.yml`: name, sidebar links, profile photo (`author.avatar`, a file in `images/`)
 - `_pages/about.html`: home page
+- `_pages/research.md`: research statement
 - `_pages/cv.md`: experience, education, awards
 - `_publications/*.md`: one file per paper; shown newest first on `/publications/`
 - `_data/navigation.yml`: header links
