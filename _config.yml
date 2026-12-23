@@ -14,6 +14,7 @@ repository               : "cpranavvignesh/cpranavvignesh.github.io"
 author:
   avatar           : "pranav.png" # filename inside /images/
   name             : "Pranav Vignesh"
+  name_native      : "பிரணவ் விக்னேஷ்" # shown next to the name in the sidebar
   bio              : "Research Assistant, Machine Learning Department"
   location         :
   employer         : "Carnegie Mellon University"
